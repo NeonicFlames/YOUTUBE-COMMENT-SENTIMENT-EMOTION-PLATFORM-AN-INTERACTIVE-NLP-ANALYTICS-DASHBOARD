@@ -1,0 +1,16 @@
+# Streamlit secrets
+.streamlit/secrets.toml
+secrets.toml
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# System or IDE specific files
+.DS_Store
+.vscode/
+.idea/
