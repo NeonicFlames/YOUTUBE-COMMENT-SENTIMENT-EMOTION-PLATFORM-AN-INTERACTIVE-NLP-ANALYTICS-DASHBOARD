@@ -15,8 +15,8 @@ This project is a Streamlit web application that analyzes the sentiment and emot
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository_url>
-   cd <repository_directory>
+   git clone https://github.com/NeonicFlames/YOUTUBE-COMMENT-SENTIMENT-EMOTION-PLATFORM-AN-INTERACTIVE-NLP-ANALYTICS-DASHBOARD.git
+   cd YOUTUBE-COMMENT-SENTIMENT-EMOTION-PLATFORM-AN-INTERACTIVE-NLP-ANALYTICS-DASHBOARD
    ```
 
 2. **Create a virtual environment (Optional but recommended):**
